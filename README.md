@@ -77,6 +77,8 @@ No: scan only networks you own or have explicit permission to inspect.
 
 Part of the Deskito suite (deskito.app): essential, local-first offline apps with no account and no cloud. Free for personal and educational use. Privacy: https://deskito.app/en/privacy/net
 
+**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+
 ## Privacy
 
 - Works offline. No account, no ads, no tracking, no analytics.
