@@ -1,92 +1,188 @@
-<p align="center"><img src="assets/icon.png" width="96" alt="Deskito Net icon"></p>
+<p align="center"><img src="assets/icon.png" width="112" alt="Deskito Net icon"></p>
 
 <h1 align="center">Deskito Net</h1>
 
-<p align="center"><strong>Your network explained on a live map: devices, open ports and checks offline.</strong><br>
-WiFi & LAN network scanner: live device map, open ports, ping, UPnP & WakeOnLAN.<br>
+<p align="center"><strong>See every device on your network, its open ports and your router's rules, explained in plain words.</strong><br>
 <em>Relax, we've got this.</em></p>
 
 <p align="center">
-<a href="#download">Download</a> ·
-<a href="#privacy">Privacy</a> ·
-<a href="https://www.deskito.app/en/net">Website</a> ·
-<a href="https://github.com/deskitoapp">More Deskito apps</a>
+<a href="https://github.com/deskitoapp/net/releases/latest"><img alt="Latest Windows release" src="https://img.shields.io/github/v/release/deskitoapp/net?label=windows&color=F26B3A"></a>
+<img alt="Android and Windows" src="https://img.shields.io/badge/platforms-Android%20%7C%20Windows-444">
+<img alt="Works offline" src="https://img.shields.io/badge/works-offline-2e7d32">
+<img alt="No account" src="https://img.shields.io/badge/account-not%20needed-2e7d32">
+<img alt="Free for personal use" src="https://img.shields.io/badge/personal%20use-free-1565c0">
 </p>
-
-<p align="center"><img src="assets/feature-graphic-1024x500.png" width="720" alt="Deskito Net"></p>
 
 <p align="center">
-<img src="assets/01-map.png" width="200" alt="Deskito Net screenshot">
-<img src="assets/02-findings.png" width="200" alt="Deskito Net screenshot">
-<img src="assets/03-router.png" width="200" alt="Deskito Net screenshot">
-<img src="assets/04-diag.png" width="200" alt="Deskito Net screenshot">
+<a href="#download"><b>Download</b></a> ·
+<a href="#features">Features</a> ·
+<a href="docs/faq.md">FAQ</a> ·
+<a href="docs/privacy-and-permissions.md">Privacy</a> ·
+<a href="https://www.deskito.app/en/net">Website</a>
 </p>
+
+<p align="center"><img src="assets/feature-graphic-1024x500.png" width="760" alt="Deskito Net"></p>
+
+Deskito Net is a local network scanner and Wi-Fi diagnostics tool. It maps every device on your network, checks open ports and router rules, finds the step where the internet connection fails, and explains each finding with what to do next. Clear for anyone, complete enough for technicians, with a gentle mode for industrial networks.
+
+## At a glance
+
+| Topic | Details |
+| :--- | :--- |
+| **Platforms** | Windows 10/11 x64 (installer or portable ZIP) · Android (Google Play listing coming soon) |
+| **Account** | Not needed. No sign-up, no ads, no tracking, no analytics. |
+| **Network** | Your local network. Only the last two steps of the internet check, when you run it, reach outside toward the target you choose. |
+| **Your data** | On the device, in a separate encrypted vault per site (XChaCha20-Poly1305). |
+| **Languages** | English and Italian |
+| **Price** | Free for personal and educational use |
+
+## Who it's for
+
+- Home users asking who is on their Wi-Fi and why the internet is slow
+- IT technicians and small-office administrators
+- Integrators commissioning or auditing industrial and building networks
+- Teachers explaining how a local network works
 
 ## Download
 
-| Platform | How |
+| Platform | Get it |
 | :--- | :--- |
+| **Windows 10/11 (x64)** | [**Installer (.msi)**](https://github.com/deskitoapp/net/releases/latest/download/DeskitoNet-windows-x64.msi) — recommended. Installs for your user only, no administrator rights, Start menu entry. |
+| | [Portable ZIP](https://github.com/deskitoapp/net/releases/latest/download/DeskitoNet-windows-x64-portable.zip) — unzip anywhere and run `Deskito Net.exe`. |
+| **winget** | `winget install Deskito.Net` — available once the package is approved in the winget catalog. |
 | **Android** | Google Play listing coming soon |
-| **Windows 10/11 (x64)** | [Download the installer](https://github.com/deskitoapp/net/releases/latest/download/DeskitoNet-windows-x64.msi) (recommended: for your user only, no administrator rights, Start menu entry) · [Portable ZIP](https://github.com/deskitoapp/net/releases/latest/download/DeskitoNet-windows-x64-portable.zip) — unzip anywhere and run `Deskito Net.exe`. All versions and checksums: [Releases](https://github.com/deskitoapp/net/releases) |
 
-Updating on Windows: run the new installer over the old one (or replace the folder of the portable ZIP). Your data lives in your user profile, not in the app folder, and stays when you update or uninstall. The Windows build is not code-signed yet: Windows may warn about an unknown publisher on first launch; compare the file with `SHA256SUMS` on the release page.
+All versions, release notes and `SHA256SUMS`: [Releases](https://github.com/deskitoapp/net/releases). **Updating:** run the new installer over the old one, or replace the portable folder; your data lives in your user profile and is kept. **First launch:** the Windows build is not code-signed yet, so Windows may show an "unknown publisher" warning; compare the file's SHA-256 with `SHA256SUMS` on the release page.
 
-## What it does
+<p align="center">
+<img src="assets/01-map.png" width="190" alt="Deskito Net on Android: map">
+<img src="assets/02-findings.png" width="190" alt="Deskito Net on Android: findings">
+<img src="assets/03-router.png" width="190" alt="Deskito Net on Android: router">
+<img src="assets/04-diag.png" width="190" alt="Deskito Net on Android: diag">
+</p>
 
-Who is on your Wi-Fi? Why is the internet slow? Which ports did the router open? Deskito Net gives you a clear answer in seconds on a living network map — with no account, no cloud and no ads.
+<a id="features"></a>
 
-Deskito Net is a local network scanner and Wi-Fi diagnostics tool built to be understood by anyone and complete enough for technicians and IT admins: it maps every device on your network, checks open ports and router rules, and explains every finding in plain words with what to do next.
+## Features
 
-### What you get in 20 seconds
+### Network map in seconds
 
-- Live network map: your router in the center, every device grouped by type, solid/dashed links (certain vs inferred), smooth zoom and instant highlights for new devices.
-- Who's on your Wi-Fi & what's open: automatic device type recognition (PC, phone, printer, camera, smart home), open ports and service banners.
-- Things to check: clear traffic-light severity (good to know / worth checking) explained in plain language, with actionable next steps. No security degree needed.
-- Why isn't it working?: 5-step internet diagnostics from your device to the web, pinpointing the exact step that fails.
-- Router mirror: read-only UPnP inspection to spot ports exposed to the internet, double NAT, CGNAT and the first hops leaving your network.
+- Live map with the router at the centre and devices grouped by type; solid links are certain, dashed ones inferred.
+- Device type recognition (PC, phone, printer, camera, smart home), open ports and service banners.
+- "Things to check" with a traffic-light severity and the next step in plain language.
 
-### Essential network tools
+### Why isn't it working?
 
-- Live ping with latency chart and jitter explanation to spot weak or crowded Wi-Fi instantly.
-- Check an address: see if it responds, what ports are open and what its web page reports.
-- Port guide: type any port number (e.g. 3389, 445, 9100) for a plain-English explanation.
-- Wake-on-LAN to wake a PC on your local network.
-- "Is it you?": print a quick test page to identify which printer is which.
+- 5-step internet diagnosis from your device to the web, pinpointing the step that fails.
+- Read-only router inspection via UPnP: ports exposed to the internet, double NAT, CGNAT and the first hops out of your network.
+- Live ping with latency chart and jitter explanation.
 
-### Changes, sites & offline reports
+### Everyday tools
 
-- Approve your baseline once: every new device, open port or router rule shows up immediately in Changes.
-- Separate encrypted vault for every site — home, office, clients (XChaCha20-Poly1305) with OS-protected keys.
-- Password-protected site export/import (.deskitonet) and single-file offline HTML report with an SVG map, optional name masking and password lock.
+- Check an address: is it up, which ports are open, what its web page reports.
+- Port guide: type any port number (3389, 445, 9100…) for a plain explanation.
+- Wake-on-LAN, and a test page to identify which printer is which.
 
-### Gentle on sensitive & industrial networks
+### Changes, sites and reports
 
-- Gentle mode: slower, quieter scans with fewer concurrent connections for delicate networks.
-- Optional read-only industrial lens: identifies PLCs and field devices speaking Modbus, Siemens S7, EtherNet/IP, OPC UA, BACnet and MQTT without ever writing or changing anything.
+- Approve a baseline once; new devices, open ports or router rules then appear in Changes.
+- One encrypted vault per site (home, office, customers).
+- Password-protected site export (`.deskitonet`) and a single-file offline HTML report with an SVG map and optional name masking.
 
-### Frequently asked questions
+### Gentle on industrial networks
 
-**Does Deskito Net send my network data to the cloud?**
-No. No account, no cloud, no tracking. Only the final two steps of the internet check (when you run it) reach outside your network toward the target you choose.
+- Gentle mode: slower, quieter scans with fewer concurrent connections.
+- Optional read-only industrial lens that recognises PLCs and field devices speaking Modbus, S7, EtherNet/IP, OPC UA, BACnet and MQTT, without writing or changing anything.
 
-**Does it require GPS location permission?**
-No. Android hides other devices' MAC addresses, so Deskito Net identifies devices from names, ports and services without asking for invasive permissions.
+## How your data moves
 
-**Can I scan any network?**
-No: scan only networks you own or have explicit permission to inspect.
+```mermaid
+flowchart LR
+  app["Deskito Net"] -->|"scan · ping · ports · UPnP"| lan["Devices on your LAN"]
+  app -->|"only when you run the internet check"| target(("Target you choose"))
+  app --> vault[("Encrypted vault per site")]
+```
 
-Part of the Deskito suite (deskito.app): essential, local-first offline apps with no account and no cloud. Free for personal and educational use. Privacy: https://deskito.app/en/privacy/net
+Scans stay on your local network. Only the last two steps of the internet check, when you start it, contact the external target you choose. No location permission, no account, no cloud.
 
-**Other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+## Technical details
 
-## Privacy
+| Item | Specification |
+| :--- | :--- |
+| **Discovery** | ARP/neighbour table, ping, mDNS, SSDP/UPnP, port probes |
+| **Industrial protocols (read-only)** | Modbus TCP, S7, EtherNet/IP, OPC UA, BACnet, MQTT |
+| **Reports** | Offline HTML with SVG map, `.deskitonet` encrypted export |
+| **Storage** | XChaCha20-Poly1305 vault per site |
 
-- Works offline. No account, no ads, no tracking, no analytics.
-- Your files stay on your device, or travel only over your own local network when you send them.
-- Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · Terms: [www.deskito.app/en/terms](https://www.deskito.app/en/terms)
+## On Windows
 
-## About
+- Scans run faster on a wired PC and can see more of the network than a phone on Wi-Fi.
+- Works without administrator rights.
+- Data folder: `%LOCALAPPDATA%\DeskitoNet`. Back it up to keep your work; it is not removed when you update or uninstall.
 
-Deskito Net is part of [Deskito](https://www.deskito.app/en), a family of offline-first apps for Android and Windows. Source code is not public; this repository hosts the Windows releases, documentation and changelog.
+## Frequently asked questions
 
-Questions: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com) · Website: [www.deskito.app/en/net](https://www.deskito.app/en/net)
+<details><summary><b>Who is on my Wi-Fi?</b></summary>
+
+Run a scan: Deskito Net lists every device with its type, name and open services on a live map, and highlights new ones.
+
+</details>
+
+<details><summary><b>Why is my internet slow or down?</b></summary>
+
+Run "Why isn't it working?": a 5-step check from your device to the web shows exactly which step fails, and live ping shows latency and jitter.
+
+</details>
+
+<details><summary><b>Which ports has my router opened to the internet?</b></summary>
+
+The router mirror reads UPnP rules (read-only) and shows ports exposed to the internet, double NAT and CGNAT.
+
+</details>
+
+<details><summary><b>Does it need location permission?</b></summary>
+
+No. Android hides other devices' hardware addresses, so the app identifies devices from names, ports and services instead.
+
+</details>
+
+<details><summary><b>Does it send my network data anywhere?</b></summary>
+
+No. Results stay on the device in an encrypted vault. Only the last two steps of the internet check reach the target you choose.
+
+</details>
+
+All 10 answers: [docs/faq.md](docs/faq.md)
+
+## Good to know
+
+- Scan only networks you own or have explicit permission to inspect.
+- The industrial lens only reads; on delicate networks use gentle mode and agree scans with the plant owner.
+
+**This page in other languages:** [de-DE](docs/i18n/README.de-DE.md) · [es-ES](docs/i18n/README.es-ES.md) · [fr-FR](docs/i18n/README.fr-FR.md) · [id](docs/i18n/README.id.md) · [it-IT](docs/i18n/README.it-IT.md) · [nl-NL](docs/i18n/README.nl-NL.md) · [pl-PL](docs/i18n/README.pl-PL.md) · [pt-BR](docs/i18n/README.pt-BR.md) · [tr-TR](docs/i18n/README.tr-TR.md)
+
+## License and support
+
+- Free for personal and educational use. Business use: see the [terms](https://www.deskito.app/en/terms) or write to [licenze@deskito.app](mailto:licenze@deskito.app).
+- Privacy policy: [www.deskito.app/en/privacy](https://www.deskito.app/en/privacy) · details for this app: [privacy and permissions](docs/privacy-and-permissions.md).
+- Questions and feedback: [deskitoapp@gmail.com](mailto:deskitoapp@gmail.com).
+- Source code is not public. This repository hosts the Windows releases, documentation and changelog.
+
+## More Deskito apps
+
+| App | What it does |
+| :--- | :--- |
+| [Deskito Factory](https://github.com/deskitoapp/factory) | Read machine and PLC tags from your phone — no heavy vendor suites. |
+| [Deskito Flow](https://github.com/deskitoapp/flow) | Plan a real project with Gantt and deadlines without a steep course. |
+| [Deskito Notes](https://github.com/deskitoapp/notes) | Do the inspection and hand over the PDF report before leaving. |
+| [Deskito Print](https://github.com/deskitoapp/print) | Print labels, barcodes and packing forms right from the warehouse. |
+| [Deskito Diff](https://github.com/deskitoapp/diff) | Return to the exact spot and see what changed between two photos. |
+| [Deskito Space](https://github.com/deskitoapp/space) | Walk through a room and get a 2D floor plan and a 360° tour in one file. |
+| [Deskito Measure](https://github.com/deskitoapp/measure) | Count and measure parts in seconds from a single photo. |
+| [Deskito Send](https://github.com/deskitoapp/send) | Move files and notes between phone and PC — no cables, no cloud. |
+| [Deskito Pulse](https://github.com/deskitoapp/pulse) | Hear if a machine is unhealthy with your phone — before it breaks. |
+| [Deskito Meeting](https://github.com/deskitoapp/meeting) | Real-time meeting minutes, offline and without recording. Nothing leaves the device. |
+| [Deskito MQTT](https://github.com/deskitoapp/mqtt) | Local MQTT broker, live topic inspector, bridge and IoT dashboards offline. |
+| [Deskito Expenses](https://github.com/deskitoapp/expenses) | Offline expense reports: receipts, mileage and trips ready in PDF and XLSX. |
+
+<p align="center"><sub>Deskito Net is part of <a href="https://www.deskito.app/en">Deskito</a>: simple apps for field and office work that run on your device, with no account and no cloud.</sub></p>
